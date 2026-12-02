@@ -166,6 +166,17 @@ A implementação também deve:
 - Consultar a permissão atual a cada operação.
 - Preservar os dados quando uma operação for negada.
 - Utilizar o princípio Deny by Default.
+### Validação após a remediação
+
+Após restaurar a condição de autorização no método `renomear()`, a aplicação foi recompilada e submetida novamente aos quatro testes de segurança.
+
+Todos os testes foram aprovados, confirmando a eficácia da correção nos cenários avaliados.
+
+**Data da validação:** 02/12/2026.
+
+**Resultado:** 4/4 testes aprovados.
+
+**Status da vulnerabilidade:** remediada no ambiente de laboratório.
 
 ## 10. Resultados dos testes
 

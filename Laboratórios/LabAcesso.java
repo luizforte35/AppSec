@@ -19,6 +19,7 @@ public class LabAcesso {
             servico.equipe()
         );
         Funcao funcao = funcoes.get(vinculo);
+        if (funcao != Funcao.EDITORA) return false;
         servicos.put(id, new Servico (servico.equipe(),
         novoNome));
 
