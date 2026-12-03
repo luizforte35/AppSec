@@ -29,7 +29,7 @@ public class LabAcesso {
 
     static void verificar(boolean passou, String caso) {
         if (!passou) throw new AssertionError(caso);
-        System.out.println("OK — " + caso);
+        System.out.println("PASS — " + caso);
     }
 
     public static void main(String[] args) {
