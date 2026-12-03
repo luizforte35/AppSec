@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Java
+*.class
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment and secrets
+.env
+
+# Local AI configuration
+.claude/
+*.log

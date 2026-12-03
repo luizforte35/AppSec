@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<title>Busca de serviços</title>
+
+<label for="busca">Buscar serviço</label>
+<input id="busca" type="search">
+<ul id="lista"></ul>
+
+<script>
+  const servicos = ["git-lab", "Portal <b>beta</b>", "Pesquisa & Desenvolvimento"];
+  const busca = document.querySelector("#busca");
+  const lista = document.querySelector("#lista");
+
+  function atualizarLista() {
+  const termo = busca.value.toLowerCase();
+  lista.replaceChildren();
+
+  for (const nome of servicos) {
+    if (nome.toLowerCase().includes(termo)) {
+      const item = document.createElement("li");
+      item.textContent = nome;
+      lista.append(item);
+    }
+  }
+}
+
+  busca.addEventListener("input", atualizarLista);
+  atualizarLista();
+</script>
+</html>
