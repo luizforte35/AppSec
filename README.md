@@ -1,4 +1,4 @@
-﻿# Application Security Labs
+# Application Security Labs
 
 ![Application Security](https://img.shields.io/badge/Application-Security-blue)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
@@ -41,8 +41,8 @@ Each laboratory is designed to demonstrate not only how vulnerabilities occur, b
 | Network Analysis | Wireshark, Nmap |
 | Operating Systems | Windows, Linux, Parrot OS |
 | Version Control | Git, GitHub |
-| DevSecOps | SAST, SCA, CI/CD â€” planned |
-| Backend Security | Spring Boot, Spring Security â€” planned |
+| DevSecOps | SAST, SCA, CI/CD — planned |
+| Backend Security | Spring Boot, Spring Security — planned |
 
 ## Security Methodology
 
@@ -200,7 +200,7 @@ The remediation uses an appropriate text-based DOM operation to prevent HTML int
 
 **Security classification:**
 
-- CWE-79 â€” Improper Neutralization of Input During Web Page Generation.
+- CWE-79 — Improper Neutralization of Input During Web Page Generation.
 - Cross-Site Scripting.
 - DOM-based security weaknesses.
 
@@ -211,8 +211,8 @@ The remediation uses an appropriate text-based DOM operation to prevent HTML int
 | Laboratory | Status |
 |---|---|
 | HTTP Fundamentals | Completed |
-| Password Manager â€” Core Implementation | Completed |
-| Password Manager â€” Security Hardening | Planned |
+| Password Manager — Core Implementation | Completed |
+| Password Manager — Security Hardening | Planned |
 | Network Traffic Analysis | In Progress |
 | Broken Access Control | Remediation Validated |
 | DOM-based XSS | Proof of Concept Completed |
@@ -229,36 +229,36 @@ The repository is progressively being organized into the following technical dom
 
 ```text
 AppSec/
-â”œâ”€â”€ README.md
-â”œâ”€â”€ SECURITY.md
-â”œâ”€â”€ .gitignore
-â”‚
-â”œâ”€â”€ 01-fundamentals/
-â”‚   â”œâ”€â”€ http-basics/
-â”‚   â””â”€â”€ network-analysis/
-â”‚
-â”œâ”€â”€ 02-secure-coding/
-â”‚   â””â”€â”€ password-manager/
-â”‚
-â”œâ”€â”€ 03-web-security/
-â”‚   â”œâ”€â”€ broken-access-control/
-â”‚   â”œâ”€â”€ dom-based-xss/
-â”‚   â”œâ”€â”€ sql-injection/
-â”‚   â””â”€â”€ csrf/
-â”‚
-â”œâ”€â”€ 04-api-security/
-â”‚   â”œâ”€â”€ authentication/
-â”‚   â”œâ”€â”€ authorization/
-â”‚   â””â”€â”€ jwt-security/
-â”‚
-â”œâ”€â”€ 05-devsecops/
-â”‚   â”œâ”€â”€ sast/
-â”‚   â”œâ”€â”€ sca/
-â”‚   â””â”€â”€ ci-cd/
-â”‚
-â”œâ”€â”€ 06-security-tools/
-â”‚
-â””â”€â”€ docs/
+├── README.md
+├── SECURITY.md
+├── .gitignore
+│
+├── 01-fundamentals/
+│   ├── http-basics/
+│   └── network-analysis/
+│
+├── 02-secure-coding/
+│   └── password-manager/
+│
+├── 03-web-security/
+│   ├── broken-access-control/
+│   ├── dom-based-xss/
+│   ├── sql-injection/
+│   └── csrf/
+│
+├── 04-api-security/
+│   ├── authentication/
+│   ├── authorization/
+│   └── jwt-security/
+│
+├── 05-devsecops/
+│   ├── sast/
+│   ├── sca/
+│   └── ci-cd/
+│
+├── 06-security-tools/
+│
+└── docs/
 ```
 
 This structure represents the intended repository organization. Some laboratories may currently use their original directory names.
@@ -284,12 +284,12 @@ Recommended laboratory structure:
 
 ```text
 laboratory/
-â”œâ”€â”€ README.md
-â”œâ”€â”€ vulnerable/
-â”œâ”€â”€ secure/
-â”œâ”€â”€ tests/
-â”œâ”€â”€ evidences/
-â””â”€â”€ requirements.txt
+├── README.md
+├── vulnerable/
+├── secure/
+├── tests/
+├── evidences/
+└── requirements.txt
 ```
 
 Directory structure and dependencies may vary according to the technologies used.
@@ -476,12 +476,3 @@ GitHub: [github.com/luizforte35](https://github.com/luizforte35)
 **Purpose:** Practical cybersecurity education and professional portfolio.
 
 **Focus:** Understand vulnerabilities, identify root causes, implement security controls, and validate remediation.
-git diff --cached --check
-
-git --no-pager diff --name-only --diff-filter=U
-
-git ls-files | Select-String -Pattern '(\.db$|\.sqlite3?$|\.log$|\.pyc$|\.key$|\.pem$|(^|/)\.env$)'
-
-git --no-pager diff --cached --stat
-
-git status
