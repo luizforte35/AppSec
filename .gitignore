@@ -1,19 +1,37 @@
 # Python
 __pycache__/
-*.pyc
+*.py[cod]
 .venv/
-
-# Java
-*.class
+venv/
 
 # Databases
 *.db
 *.sqlite
 *.sqlite3
 
-# Environment and secrets
+# Credentials and secrets
 .env
+.env.*
+!.env.example
+*.key
+*.pem
 
-# Local AI configuration
-.claude/
+# Logs
 *.log
+
+# Java
+*.class
+target/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating systems
+.DS_Store
+Thumbs.db
